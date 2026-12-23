@@ -1,0 +1,12 @@
+{
+  "nodes": [],
+  "presets": [
+    {"id":"stormwater","title":"Stormwater Investigation","keys":[]},
+    {"id":"easements","title":"Easement Research","keys":[]},
+    {"id":"development","title":"Development Review","keys":[]},
+    {"id":"topography","title":"Topographic Analysis","keys":[]},
+    {"id":"capital","title":"Capital Projects","keys":[]}
+  ],
+  "showUnassigned": true,
+  "startExpanded": false
+}

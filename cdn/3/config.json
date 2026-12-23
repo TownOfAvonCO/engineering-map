@@ -1,0 +1,3384 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0",
+        "SMALL": "layout_3"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "label": "Page"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_30",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "2"
+      ]
+    },
+    "layout_1": {
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_6",
+          "bbox": {
+            "top": "91.3%",
+            "width": "23.6%",
+            "height": "5.9%",
+            "right": "306px",
+            "bottom": "22px",
+            "left": "41.3%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "STRETCH",
+              "height": "AUTO",
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "4"
+      ]
+    },
+    "layout_2": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_7",
+          "bbox": {}
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_8",
+          "bbox": {}
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_9",
+          "bbox": {}
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "widget_10",
+          "bbox": {},
+          "setting": {}
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_16",
+          "bbox": {}
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_17",
+          "bbox": {},
+          "setting": {}
+        },
+        "11": {
+          "type": "WIDGET",
+          "widgetId": "widget_19",
+          "bbox": {},
+          "setting": {}
+        }
+      },
+      "type": "FIXED",
+      "label": "Controller layout",
+      "order": [
+        "0",
+        "1",
+        "2",
+        "11",
+        "10",
+        "9",
+        "3"
+      ]
+    },
+    "layout_3": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "0.1%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "99.9%",
+            "height": "100.0%"
+          },
+          "widgetId": "widget_1",
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            },
+            "hCenter": false,
+            "vCenter": false,
+            "heightMode": "fixed",
+            "aspectRatio": 1
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_4": {
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "content": {
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_6",
+          "bbox": {
+            "left": "-0.1%",
+            "top": "0.0%",
+            "width": "12.8%",
+            "height": "38.2%",
+            "right": "314px",
+            "bottom": "445px"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "AUTO",
+              "height": "STRETCH",
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "4"
+      ]
+    },
+    "layout_5": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_7",
+          "bbox": {}
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_8",
+          "bbox": {}
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_9",
+          "bbox": {}
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "widget_10",
+          "bbox": {}
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_16",
+          "bbox": {}
+        }
+      },
+      "type": "FIXED",
+      "label": "Controller layout",
+      "order": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "9"
+      ]
+    },
+    "layout_10": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_23",
+          "bbox": {
+            "left": "10.1%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "32.1%",
+            "width": "89.9%",
+            "height": "67.9%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Default",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_12": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_27",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "First",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_13": {
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_33",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Second",
+      "order": [
+        "1"
+      ]
+    },
+    "layout_16": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "First",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_17": {
+      "content": {
+        "0": {
+          "type": "SECTION",
+          "sectionId": "section_2",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "6.2%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "93.8%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_25",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0.0%",
+            "bottom": "92.9%",
+            "width": "100%",
+            "height": "7.1%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": true,
+              "width": "STRETCH"
+            },
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Second",
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_18": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_35",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_19": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_22",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_20": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_36",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": false,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH",
+              "width": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    }
+  },
+  "exbVersion": "1.21.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/velvet/",
+  "forBuilderAttributes": {
+    "lockLayout": false,
+    "viewPortSize": {}
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_1": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.21.0",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": false,
+          "canNavigation": true,
+          "canLayers": false,
+          "canBaseMap": true,
+          "canLocate": false,
+          "canSelect": true,
+          "canSelectState": true,
+          "canExtentNavigate": false,
+          "canScaleBar": true
+        },
+        "isUseCustomMapState": false,
+        "initialMapState": null,
+        "initialMapDataSourceID": "dataSource_1",
+        "showPopupUponSelection": false,
+        "popupDockPosition": "",
+        "disablePopUp": true,
+        "layoutIndex": "custom-layout",
+        "preLayoutIndex": 1,
+        "customLayoutPlacement": {
+          "leftTop": {
+            "isCornerHorizontal": true,
+            "cornerGroupChildren": [],
+            "horizontalGroupChildren": [],
+            "verticalGroupChildren": []
+          },
+          "rightTop": {
+            "isCornerHorizontal": true,
+            "cornerGroupChildren": [
+              "ClearActionData"
+            ],
+            "horizontalGroupChildren": [],
+            "verticalGroupChildren": []
+          },
+          "rightBottom": {
+            "isCornerHorizontal": true,
+            "cornerGroupChildren": [
+              "SelectState"
+            ],
+            "horizontalGroupChildren": [],
+            "verticalGroupChildren": [
+              "Home",
+              "Zoom",
+              "Navigation"
+            ]
+          },
+          "leftBottom": {
+            "isCornerHorizontal": false,
+            "cornerGroupChildren": [],
+            "horizontalGroupChildren": [
+              "Select",
+              "BaseMap"
+            ],
+            "verticalGroupChildren": []
+          }
+        },
+        "scaleRange": null,
+        "customLODs": null
+      },
+      "id": "widget_1",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_1",
+          "SMALL": "layout_4"
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ],
+      "label": "Map",
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "widget_6": {
+      "uri": "widgets/common/controller/",
+      "version": "1.21.0",
+      "label": "Widget Controller",
+      "config": {
+        "behavior": {
+          "onlyOpenOne": false,
+          "openStarts": [],
+          "displayType": "STACK",
+          "vertical": false,
+          "size": {
+            "widget_8": {
+              "width": 370,
+              "height": 151
+            },
+            "widget_9": {
+              "width": 372,
+              "height": 316
+            }
+          },
+          "arrangement": "floating"
+        },
+        "appearance": {
+          "space": 0,
+          "advanced": false,
+          "card": {
+            "showLabel": false,
+            "labelGrowth": 0,
+            "avatar": {
+              "type": "primary",
+              "size": "default",
+              "shape": "circle"
+            }
+          }
+        }
+      },
+      "id": "widget_6",
+      "layouts": {
+        "controller": {
+          "LARGE": "layout_2",
+          "SMALL": "layout_5"
+        }
+      },
+      "style": {
+        "background": {
+          "color": "#d6bbc1",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        },
+        "textColor": "#27171c"
+      }
+    },
+    "widget_7": {
+      "uri": "widgets/common/table/",
+      "version": "1.17.0",
+      "label": "Table",
+      "config": {
+        "layersConfig": [],
+        "arrangeType": "DROPDOWN",
+        "tableMode": "MAP",
+        "mapViewsConfig": {},
+        "enableMapExtentFilter": true,
+        "defaultExtentFilterEnabled": false
+      },
+      "id": "widget_7",
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_8": {
+      "uri": "widgets/arcgis/draw/",
+      "version": "1.17.0",
+      "label": "Draw",
+      "config": {
+        "isDisplayCanvasLayer": false,
+        "arrangement": "Toolbar",
+        "drawMode": "continuous",
+        "drawingTools": [
+          "point",
+          "polyline",
+          "polygon",
+          "rectangle",
+          "circle"
+        ],
+        "measurementsInfo": {
+          "enableMeasurements": false,
+          "fontsColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fontsSize": 12,
+          "haloColor": [
+            255,
+            255,
+            255,
+            1
+          ],
+          "haloSize": 2,
+          "decimalPlaces": {
+            "point": 5,
+            "line": 3,
+            "area": 3
+          }
+        },
+        "measurementsUnitsInfos": [],
+        "drawingElevationMode3D": "on-the-ground",
+        "layerListMode": "hide"
+      },
+      "id": "widget_8",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_9": {
+      "uri": "widgets/arcgis/elevation-profile/",
+      "version": "1.17.0",
+      "label": "Elevation Profile",
+      "config": {
+        "useMapWidget": true,
+        "activeDataSource": "ff63d3fc9c86439282ab45d5cf198967",
+        "generalSettings": {
+          "allowExport": true,
+          "isSelectToolActive": false,
+          "isDrawToolActive": false,
+          "showGridAxis": true,
+          "showAxisTitles": false,
+          "showLegend": true,
+          "buttonStyle": "ICONTEXT"
+        },
+        "configInfo": {
+          "ff63d3fc9c86439282ab45d5cf198967": {
+            "profileChartSettings": {
+              "isCustomElevationLayer": true,
+              "elevationLayerURL": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+              "linearUnit": "",
+              "elevationUnit": "",
+              "displayStatistics": true,
+              "selectedStatistics": [
+                {
+                  "name": "avgElevation",
+                  "label": "AVG Elevation",
+                  "enabled": true
+                },
+                {
+                  "name": "avgNegativeSlope",
+                  "label": "AVG Negative Slope",
+                  "enabled": true
+                },
+                {
+                  "name": "avgPositiveSlope",
+                  "label": "AVG Positive Slope",
+                  "enabled": true
+                },
+                {
+                  "name": "elevationGain",
+                  "label": "Elevation Gain",
+                  "enabled": true
+                },
+                {
+                  "name": "elevationLoss",
+                  "label": "Elevation Loss",
+                  "enabled": true
+                },
+                {
+                  "name": "maxDistance",
+                  "label": "MAX Distance",
+                  "enabled": true
+                },
+                {
+                  "name": "maxElevation",
+                  "label": "MAX Elevation",
+                  "enabled": true
+                },
+                {
+                  "name": "maxNegativeSlope",
+                  "label": "MAX Negative Slope",
+                  "enabled": true
+                },
+                {
+                  "name": "maxPositiveSlope",
+                  "label": "MAX Positive Slope",
+                  "enabled": true
+                },
+                {
+                  "name": "minElevation",
+                  "label": "MIN Elevation",
+                  "enabled": true
+                }
+              ],
+              "groundColor": "#b54900",
+              "graphicsHighlightColor": "#00ffff",
+              "showVolumetricObjLineInGraph": false,
+              "volumetricObjLineColor": "#cf4ccf",
+              "volumetricObjLabel": "Volumetric objects"
+            },
+            "profileSettings": {
+              "isProfileSettingsEnabled": false,
+              "isCustomizeOptionEnabled": false,
+              "layers": [
+                {
+                  "layerId": "ff63d3fc9c86439282ab45d5cf198967-65719a186bb545039bd831ee26298464-83fd5f37912f47d68cb871d610add812",
+                  "elevationSettings": {
+                    "type": "no elevation",
+                    "unit": "meters",
+                    "field1": "",
+                    "field2": ""
+                  },
+                  "distanceSettings": {
+                    "type": "map",
+                    "field": "Shape__Length",
+                    "unit": "kilometers"
+                  },
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#5e06a6",
+                    "lineThickness": 3
+                  }
+                },
+                {
+                  "layerId": "ff63d3fc9c86439282ab45d5cf198967-b333adadbf394a6b8d4901105cf1140f-e15161650f0c46c4a3243bb95824c621",
+                  "elevationSettings": {
+                    "type": "no elevation",
+                    "unit": "meters",
+                    "field1": "",
+                    "field2": ""
+                  },
+                  "distanceSettings": {
+                    "type": "map",
+                    "field": "Shape__Length",
+                    "unit": "kilometers"
+                  },
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#f16d89",
+                    "lineThickness": 3
+                  }
+                },
+                {
+                  "layerId": "ff63d3fc9c86439282ab45d5cf198967-b333adadbf394a6b8d4901105cf1140f-e14336f2059a4225b0a8ed7d3dea8403",
+                  "elevationSettings": {
+                    "type": "no elevation",
+                    "unit": "meters",
+                    "field1": "",
+                    "field2": ""
+                  },
+                  "distanceSettings": {
+                    "type": "map",
+                    "field": "Shape__Length",
+                    "unit": "kilometers"
+                  },
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#b1b7e9",
+                    "lineThickness": 3
+                  }
+                },
+                {
+                  "layerId": "ff63d3fc9c86439282ab45d5cf198967-b333adadbf394a6b8d4901105cf1140f-4f0c92e0051c425b8be04ccc824e0e92",
+                  "elevationSettings": {
+                    "type": "no elevation",
+                    "unit": "meters",
+                    "field1": "",
+                    "field2": ""
+                  },
+                  "distanceSettings": {
+                    "type": "map",
+                    "field": "Shape__Length",
+                    "unit": "kilometers"
+                  },
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#1a2f98",
+                    "lineThickness": 3
+                  }
+                },
+                {
+                  "layerId": "ff63d3fc9c86439282ab45d5cf198967-f8e1b7a9421a49a0adb6984e52357c18-e678d9e463a24354b13342bc2ff872c5",
+                  "elevationSettings": {
+                    "type": "no elevation",
+                    "unit": "meters",
+                    "field1": "",
+                    "field2": ""
+                  },
+                  "distanceSettings": {
+                    "type": "map",
+                    "field": "Shape__Length",
+                    "unit": "kilometers"
+                  },
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#fb7c0b",
+                    "lineThickness": 3
+                  }
+                }
+              ],
+              "graphicsHighlightColor": "#00ffff",
+              "nextSelectableLineOptions": {
+                "displayNextSelectableLine": true,
+                "style": {
+                  "lineType": "dotted-line",
+                  "lineColor": "#fcfc03",
+                  "lineThickness": 3
+                }
+              },
+              "supportAddedLayers": false,
+              "selectionModeOptions": {
+                "selectionMode": "multiple",
+                "style": {
+                  "lineType": "dotted-line",
+                  "lineColor": "#fcfc03",
+                  "lineThickness": 3
+                }
+              }
+            },
+            "assetSettings": {
+              "isAssetSettingsEnabled": false,
+              "layers": [],
+              "assetIntersectingBuffer": {
+                "enabled": false,
+                "bufferDistance": 10,
+                "bufferUnits": "",
+                "bufferSymbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    239,
+                    132,
+                    38,
+                    128
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      184,
+                      115,
+                      59,
+                      255
+                    ],
+                    "width": 1.5,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              }
+            },
+            "elevationLayersSettings": {
+              "addedElevationLayers": [
+                {
+                  "id": "175706410738680871747070554913",
+                  "useDataSource": null,
+                  "label": "Terrain3D",
+                  "elevationLayerUrl": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#b54900",
+                    "lineThickness": 2
+                  },
+                  "displayStatistics": true,
+                  "selectedStatistics": [
+                    {
+                      "name": "avgElevation",
+                      "label": "AVG Elevation",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgNegativeSlope",
+                      "label": "AVG Negative Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgPositiveSlope",
+                      "label": "AVG Positive Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationGain",
+                      "label": "Elevation Gain",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationLoss",
+                      "label": "Elevation Loss",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxDistance",
+                      "label": "MAX Distance",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxElevation",
+                      "label": "MAX Elevation",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxNegativeSlope",
+                      "label": "MAX Negative Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxPositiveSlope",
+                      "label": "MAX Positive Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "minElevation",
+                      "label": "MIN Elevation",
+                      "enabled": true
+                    }
+                  ]
+                }
+              ],
+              "groundLayerId": "175706410738680871747070554913",
+              "linearUnit": "",
+              "elevationUnit": "",
+              "showVolumetricObjLineInGraph": false,
+              "volumetricObjSettingsOptions": {
+                "id": "363580294745311061747070554913",
+                "style": {
+                  "lineType": "solid-line",
+                  "lineColor": "#cf4ccf",
+                  "lineThickness": 2
+                },
+                "volumetricObjLabel": "Volumetric objects",
+                "displayStatistics": false,
+                "selectedStatistics": [
+                  {
+                    "name": "avgElevation",
+                    "label": "AVG Elevation",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgNegativeSlope",
+                    "label": "AVG Negative Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgPositiveSlope",
+                    "label": "AVG Positive Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationGain",
+                    "label": "Elevation Gain",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationLoss",
+                    "label": "Elevation Loss",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxDistance",
+                    "label": "MAX Distance",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxElevation",
+                    "label": "MAX Elevation",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxNegativeSlope",
+                    "label": "MAX Negative Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxPositiveSlope",
+                    "label": "MAX Positive Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "minElevation",
+                    "label": "MIN Elevation",
+                    "enabled": true
+                  }
+                ]
+              }
+            }
+          },
+          "dataSource_2": {
+            "elevationLayersSettings": {
+              "addedElevationLayers": [
+                {
+                  "id": "39684498586541771747070555523",
+                  "useDataSource": null,
+                  "label": "Terrain3D",
+                  "elevationLayerUrl": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+                  "style": {
+                    "lineType": "solid-line",
+                    "lineColor": "#b54900",
+                    "lineThickness": 2
+                  },
+                  "displayStatistics": true,
+                  "selectedStatistics": [
+                    {
+                      "name": "avgElevation",
+                      "label": "AVG Elevation",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgNegativeSlope",
+                      "label": "AVG Negative Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "avgPositiveSlope",
+                      "label": "AVG Positive Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationGain",
+                      "label": "Elevation Gain",
+                      "enabled": true
+                    },
+                    {
+                      "name": "elevationLoss",
+                      "label": "Elevation Loss",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxDistance",
+                      "label": "MAX Distance",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxElevation",
+                      "label": "MAX Elevation",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxNegativeSlope",
+                      "label": "MAX Negative Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "maxPositiveSlope",
+                      "label": "MAX Positive Slope",
+                      "enabled": true
+                    },
+                    {
+                      "name": "minElevation",
+                      "label": "MIN Elevation",
+                      "enabled": true
+                    }
+                  ]
+                }
+              ],
+              "groundLayerId": "39684498586541771747070555523",
+              "linearUnit": "",
+              "elevationUnit": "",
+              "showVolumetricObjLineInGraph": false,
+              "volumetricObjSettingsOptions": {
+                "id": "85561694848529051747070555377",
+                "style": {
+                  "lineType": "solid-line",
+                  "lineColor": "#cf4ccf",
+                  "lineThickness": 2
+                },
+                "volumetricObjLabel": "Volumetric objects",
+                "displayStatistics": true,
+                "selectedStatistics": [
+                  {
+                    "name": "avgElevation",
+                    "label": "AVG Elevation",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgNegativeSlope",
+                    "label": "AVG Negative Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "avgPositiveSlope",
+                    "label": "AVG Positive Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationGain",
+                    "label": "Elevation Gain",
+                    "enabled": true
+                  },
+                  {
+                    "name": "elevationLoss",
+                    "label": "Elevation Loss",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxDistance",
+                    "label": "MAX Distance",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxElevation",
+                    "label": "MAX Elevation",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxNegativeSlope",
+                    "label": "MAX Negative Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "maxPositiveSlope",
+                    "label": "MAX Positive Slope",
+                    "enabled": true
+                  },
+                  {
+                    "name": "minElevation",
+                    "label": "MIN Elevation",
+                    "enabled": true
+                  }
+                ]
+              }
+            },
+            "profileSettings": {
+              "isProfileSettingsEnabled": false,
+              "isCustomizeOptionEnabled": false,
+              "layers": [],
+              "selectionModeOptions": {
+                "selectionMode": "multiple",
+                "style": {
+                  "lineType": "dotted-line",
+                  "lineColor": "#fcfc03",
+                  "lineThickness": 3
+                }
+              },
+              "supportAddedLayers": false
+            },
+            "assetSettings": {
+              "isAssetSettingsEnabled": false,
+              "layers": [],
+              "assetIntersectingBuffer": {
+                "enabled": false,
+                "bufferDistance": 10,
+                "bufferUnits": "",
+                "bufferSymbol": {
+                  "type": "esriSFS",
+                  "color": [
+                    239,
+                    132,
+                    38,
+                    128
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "color": [
+                      184,
+                      115,
+                      59,
+                      255
+                    ],
+                    "width": 1.5,
+                    "style": "esriSLSSolid"
+                  },
+                  "style": "esriSFSSolid"
+                }
+              }
+            }
+          }
+        }
+      },
+      "id": "widget_9",
+      "outputDataSources": [
+        "widget_9-output"
+      ],
+      "useDataSources": [],
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_10": {
+      "uri": "widgets/common/select/",
+      "version": "1.20.0",
+      "label": "Select",
+      "config": {
+        "useMap": true,
+        "dataAttributeInfo": {
+          "allowGenerated": false,
+          "dataSourceItems": []
+        },
+        "mapInfo": {},
+        "interactiveTools": {
+          "tools": [
+            "polygon"
+          ],
+          "partiallyWithin": true
+        },
+        "spatialSelection": {
+          "enable": true,
+          "useDataSources": [],
+          "relationships": [
+            "Crosses",
+            "Intersects",
+            "Overlaps",
+            "Touches"
+          ],
+          "buffer": {
+            "enable": true,
+            "distance": 0,
+            "unit": "Meters"
+          }
+        }
+      },
+      "id": "widget_10",
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_16": {
+      "uri": "widgets/common/edit/",
+      "version": "1.17.0",
+      "label": "Edit",
+      "config": {
+        "layersConfig": [],
+        "editMode": "GEOMETRY",
+        "selfSnapping": false,
+        "featureSnapping": false,
+        "defaultSelfEnabled": false,
+        "defaultFeatureEnabled": false,
+        "defaultSnapLayers": [],
+        "description": "",
+        "noDataMessage": "",
+        "snapSettingMode": "FLEXIBLE",
+        "tooltip": true,
+        "templateFilter": true,
+        "relatedRecords": true,
+        "mapViewsConfig": {
+          "widget_1-ff63d3fc9c86439282ab45d5cf198967": {
+            "customizeLayers": true,
+            "customJimuLayerViewIds": [
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-8a7014fc19644ee5bff5ac043408136c-9465197e43994a7a84f6ab87f78ae4b6",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-8a7014fc19644ee5bff5ac043408136c-df85769f6e304fac85815e346fd09aa6",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-f924cec90b5e464faf040d85bc525d41",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-5ddcf3fc04994256bfafbaa48a616187",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-d179c4ee5f754a129f423209f7f2d860",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-7e7d386001844a0eb768928b628a51d3",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-2b7b04f2aef04b62928002cdfa4019ac",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-5cc397fceaa740f3b69cf8d31833e496",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-46d0e45f81964cb391d95ef9684f66ad",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-73f36bb20c7e41c1b682496076537951",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-590cb03d4b43423298232491aab3589b",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-66b6f4ff11ab47f49cad753222c9a36b",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-15192c5ea7b24bb0a4d390cbade4a733-a822161f396543d3a369dc45e2a36fb6",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-0350f84aed0c47748991f929df428797-0f493d4a6bb0451dab2d21f577bb76c7",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-0350f84aed0c47748991f929df428797-52017a3188ad48d2b3c71faf6a2014a8",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-0350f84aed0c47748991f929df428797-45ba723770a74205912c79ec38ed3013",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-2ff28be1d3d84ca09717e076e63f5c01-0b506112b9414d6ea7563bfbd6e321b4",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-2ff28be1d3d84ca09717e076e63f5c01-fbd0c16a93f04f2ca5f66028e5a2ba38",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-2ff28be1d3d84ca09717e076e63f5c01-8352b83659e84ecab3090875ad852de8",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-2ff28be1d3d84ca09717e076e63f5c01-1cb0724f474d4f8ba7819850abde6386",
+              "widget_1-ff63d3fc9c86439282ab45d5cf198967-30b848e38edb449cb3e02da12bc4d9f5-2ff28be1d3d84ca09717e076e63f5c01-cb2461aac10545c0a0936d2b7202eac5"
+            ],
+            "layersConfig": []
+          }
+        }
+      },
+      "id": "widget_16",
+      "useMapWidgetIds": [
+        "widget_1"
+      ],
+      "useDataSources": []
+    },
+    "widget_17": {
+      "uri": "widgets/arcgis/measurement/",
+      "version": "1.17.0",
+      "label": "Measurement",
+      "config": {
+        "enableDistance": true,
+        "defaultDistanceUnit": "us-feet",
+        "enableArea": true,
+        "defaultAreaUnit": "acres",
+        "arrangement": "CLASSIC"
+      },
+      "id": "widget_17",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_19": {
+      "uri": "widgets/common/print/",
+      "version": "1.17.0",
+      "label": "Print",
+      "config": {
+        "printServiceType": "CUSTOMIZE",
+        "printTemplateType": "CUSTOMIZE",
+        "modeType": "CLASSIC",
+        "commonSetting": {
+          "scalePreserved": false,
+          "layoutOptions": {
+            "titleText": "ArcGIS Web Map"
+          },
+          "outScale": 36978595.474472,
+          "exportOptions": {
+            "dpi": 96
+          },
+          "printExtentType": "CURRENT MAP EXTENT",
+          "forceFeatureAttributes": false,
+          "wkid": 102100,
+          "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+          "enableTitle": true,
+          "enableMapPrintExtents": true,
+          "enableOutputSpatialReference": false,
+          "enableQuality": true,
+          "enableFeatureAttribution": true
+        },
+        "previewBackgroundColor": "rgba(0,216,237,1)",
+        "enablePreview": true,
+        "previewOutLine": {
+          "color": "#000",
+          "size": "4px"
+        },
+        "hasInitBorder": true,
+        "printCustomTemplate": [
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "A3 Landscape",
+            "layout": "A3 Landscape",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_0",
+            "mapFrameSize": [
+              40,
+              21.17
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "A3 Portrait",
+            "layout": "A3 Portrait",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_1",
+            "mapFrameSize": [
+              27.68,
+              33.45
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "A4 Landscape",
+            "layout": "A4 Landscape",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_2",
+            "mapFrameSize": [
+              27.76,
+              15.92
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "A4 Portrait",
+            "layout": "A4 Portrait",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_3",
+            "mapFrameSize": [
+              19.02,
+              22.29
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "Letter ANSI A Landscape",
+            "layout": "Letter ANSI A Landscape",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_4",
+            "mapFrameSize": [
+              10,
+              6.25
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "Letter ANSI A Portrait",
+            "layout": "Letter ANSI A Portrait",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_5",
+            "mapFrameSize": [
+              7.5,
+              8
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "Tabloid ANSI B Landscape",
+            "layout": "Tabloid ANSI B Landscape",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_6",
+            "mapFrameSize": [
+              16,
+              7.76
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "exportOptions": {
+              "dpi": 96
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": false,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "Tabloid ANSI B Portrait",
+            "layout": "Tabloid ANSI B Portrait",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_7",
+            "mapFrameSize": [
+              10,
+              13.61
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": false,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "selectedFormatList": [
+              "pdf"
+            ]
+          },
+          {
+            "scalePreserved": false,
+            "outScale": 36978595.474472,
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "scalebarUnit": "Miles",
+              "legendLayers": null
+            },
+            "exportOptions": {
+              "dpi": 96,
+              "width": 800,
+              "height": 1100
+            },
+            "printExtentType": "CURRENT MAP EXTENT",
+            "attributionVisible": false,
+            "forceFeatureAttributes": true,
+            "wkid": 102100,
+            "wkidLabel": "WGS_1984_Web_Mercator_Auxiliary_Sphere",
+            "enableTitle": true,
+            "legendEnabled": true,
+            "enableMapPrintExtents": true,
+            "enableOutputSpatialReference": true,
+            "enableQuality": true,
+            "enableFeatureAttribution": true,
+            "enableMapSize": true,
+            "overrideCommonSetting": false,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableLegend": true,
+            "enableScalebarUnit": true,
+            "enableCustomTextElements": true,
+            "label": "MAP_ONLY",
+            "layout": "MAP_ONLY",
+            "format": "pdf",
+            "reportTypes": "Service Report",
+            "layoutTypes": "Service Layout",
+            "templateId": "config_custom_8",
+            "selectedFormatList": [
+              "pdf"
+            ]
+          }
+        ],
+        "useUtility": {
+          "utilityId": "utility_1"
+        },
+        "formatList": [
+          "pdf",
+          "png32",
+          "png8",
+          "jpg",
+          "gif",
+          "eps",
+          "svg",
+          "svgz",
+          "aix",
+          "tiff"
+        ],
+        "defaultFormat": "pdf",
+        "layoutChoiceList": [
+          {
+            "label": "A3 Landscape",
+            "layout": "A3 Landscape",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "A3 Landscape",
+            "mapFrameSize": [
+              40,
+              21.17
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "A3 Portrait",
+            "layout": "A3 Portrait",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "A3 Portrait",
+            "mapFrameSize": [
+              27.68,
+              33.45
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "A4 Landscape",
+            "layout": "A4 Landscape",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "A4 Landscape",
+            "mapFrameSize": [
+              27.76,
+              15.92
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "A4 Portrait",
+            "layout": "A4 Portrait",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "A4 Portrait",
+            "mapFrameSize": [
+              19.02,
+              22.29
+            ],
+            "mapFrameUnit": "CENTIMETER",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "Letter ANSI A Landscape",
+            "layout": "Letter ANSI A Landscape",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "Letter ANSI A Landscape",
+            "mapFrameSize": [
+              10,
+              6.25
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "Letter ANSI A Portrait",
+            "layout": "Letter ANSI A Portrait",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "Letter ANSI A Portrait",
+            "mapFrameSize": [
+              7.5,
+              8
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "Tabloid ANSI B Landscape",
+            "layout": "Tabloid ANSI B Landscape",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "Tabloid ANSI B Landscape",
+            "mapFrameSize": [
+              16,
+              7.76
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": true,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": true,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "Tabloid ANSI B Portrait",
+            "layout": "Tabloid ANSI B Portrait",
+            "format": "pdf",
+            "layoutOptions": {
+              "titleText": "ArcGIS Web Map",
+              "legend": false,
+              "scalebarUnit": "Miles",
+              "legendLayers": [],
+              "customTextElements": [],
+              "elementOverrides": {
+                "North Arrow": {
+                  "name": "North Arrow",
+                  "type": "CIMMarkerNorthArrow",
+                  "visible": true
+                }
+              }
+            },
+            "layoutTemplate": "Tabloid ANSI B Portrait",
+            "mapFrameSize": [
+              10,
+              13.61
+            ],
+            "mapFrameUnit": "INCH",
+            "hasAuthorText": true,
+            "hasCopyrightText": false,
+            "hasLegend": true,
+            "hasTitleText": true,
+            "customTextElementEnableList": [],
+            "enableNorthArrow": true,
+            "enableLegend": true,
+            "enableAuthor": true,
+            "enableCopyright": false,
+            "enableScalebarUnit": true
+          },
+          {
+            "label": "MAP_ONLY",
+            "layout": "MAP_ONLY",
+            "format": "pdf",
+            "layoutTemplate": "MAP_ONLY",
+            "enableScalebarUnit": true
+          }
+        ],
+        "supportCustomLayout": true,
+        "supportReport": false,
+        "supportCustomReport": false
+      },
+      "id": "widget_19",
+      "useMapWidgetIds": [
+        "widget_1"
+      ],
+      "style": {
+        "border": {
+          "color": "",
+          "type": "solid",
+          "width": "1px"
+        }
+      },
+      "useUtilities": [
+        {
+          "utilityId": "utility_1"
+        }
+      ],
+      "inControllerUx": "inPanel"
+    },
+    "widget_22": {
+      "uri": "widgets/arcgis/legend/",
+      "version": "1.21.0",
+      "label": "Legend",
+      "config": {
+        "style": {
+          "useCustom": true
+        },
+        "legendMode": "show-within-extent",
+        "cardStyle": false
+      },
+      "id": "widget_22",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_23": {
+      "uri": "widgets/common/navigator/",
+      "version": "1.21.0",
+      "label": "Views Navigation",
+      "config": {
+        "data": {
+          "type": "AUTO",
+          "section": "section_2",
+          "views": []
+        },
+        "display": {
+          "type": "nav",
+          "navStyle": "default",
+          "standard": {
+            "gap": "0px",
+            "scrollable": true,
+            "showIcon": false,
+            "showText": true,
+            "iconPosition": "start",
+            "textAlign": "center"
+          },
+          "vertical": false,
+          "advanced": true,
+          "variant": {
+            "root": {
+              "bg": ""
+            },
+            "item": {
+              "default": {
+                "color": "#000000",
+                "size": "20px",
+                "bold": true
+              },
+              "active": {
+                "color": "var(--sys-color-primary-dark)",
+                "bg": "",
+                "underline": true
+              },
+              "hover": {
+                "bg": "var(--sys-color-primary-light)"
+              }
+            }
+          }
+        }
+      },
+      "id": "widget_23"
+    },
+    "widget_25": {
+      "uri": "widgets/layout/fixed/",
+      "version": "1.21.0",
+      "label": "Fixed Panel",
+      "config": null,
+      "id": "widget_25",
+      "layouts": {
+        "DEFAULT": {
+          "LARGE": "layout_10"
+        }
+      }
+    },
+    "widget_27": {
+      "uri": "widgets/arcgis/feature-info/",
+      "version": "1.21.0",
+      "label": "Feature Info",
+      "config": {
+        "dsNavigator": true,
+        "featureNavigator": false,
+        "clearSelection": true
+      },
+      "id": "widget_27",
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_30": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.21.0",
+      "label": "Sidebar",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "FIRST",
+        "overlay": false,
+        "size": "286px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--sys-color-primary-dark)",
+            "width": "2px"
+          }
+        },
+        "resizable": true,
+        "toggleBtn": {
+          "visible": true,
+          "iconSource": 1,
+          "icon": "LEFT",
+          "offsetX": 20,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 24,
+          "width": 25,
+          "height": 100,
+          "border": {
+            "type": "solid",
+            "color": "var(--sys-color-primary-dark)",
+            "width": "2px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--sys-color-action-text)"
+              },
+              "bg": {
+                "useTheme": false,
+                "color": "#ff1a00"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": false,
+                "color": "#e8f757"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "0 92px 92px 0"
+            }
+          },
+          "template": "default"
+        },
+        "defaultState": 0,
+        "expandTooltip": "Expand Feature Info"
+      },
+      "id": "widget_30",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_12"
+        },
+        "SECOND": {
+          "LARGE": "layout_13"
+        }
+      }
+    },
+    "widget_33": {
+      "uri": "widgets/layout/sidebar/",
+      "version": "1.21.0",
+      "label": "Sidebar 2",
+      "config": {
+        "direction": "HORIZONTAL",
+        "collapseSide": "SECOND",
+        "overlay": false,
+        "size": "421px",
+        "divider": {
+          "visible": true,
+          "lineStyle": {
+            "type": "solid",
+            "color": "var(--sys-color-primary-dark)",
+            "width": "2px"
+          }
+        },
+        "resizable": true,
+        "toggleBtn": {
+          "visible": true,
+          "iconSource": 0,
+          "icon": "RIGHT",
+          "offsetX": -15,
+          "offsetY": 0,
+          "position": "CENTER",
+          "iconSize": 14,
+          "width": 15,
+          "height": 60,
+          "border": {
+            "type": "solid",
+            "color": "var(--sys-color-primary-dark)",
+            "width": "2px"
+          },
+          "color": {
+            "normal": {
+              "icon": {
+                "useTheme": false,
+                "color": "var(--sys-color-action-text)"
+              },
+              "bg": {
+                "useTheme": true,
+                "color": "var(--sys-color-action)"
+              }
+            },
+            "hover": {
+              "bg": {
+                "useTheme": true,
+                "color": "var(--sys-color-action-pressed)"
+              }
+            }
+          },
+          "expandStyle": {
+            "style": {
+              "borderRadius": "92px 0 0 92px"
+            }
+          },
+          "collapseStyle": {
+            "style": {
+              "borderRadius": "92px 0 0 92px"
+            }
+          }
+        },
+        "defaultState": 1
+      },
+      "id": "widget_33",
+      "layouts": {
+        "FIRST": {
+          "LARGE": "layout_16"
+        },
+        "SECOND": {
+          "LARGE": "layout_17"
+        }
+      }
+    },
+    "widget_35": {
+      "uri": "widgets/avon-layer-manager/",
+      "version": "1.1.0",
+      "label": "Avon Layer Manager",
+      "config": {
+        "nodes": [
+          {
+            "id": "mxyx6qykd6w3cql3",
+            "parent": "mxyybltv9kz5e4a4",
+            "kind": "layer",
+            "title": "2-202603 Lake Concept+Sections",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a1c7442b51-layer-154"
+          },
+          {
+            "id": "mxyx6qyk40y258eq",
+            "parent": "",
+            "kind": "folder",
+            "title": "Development"
+          },
+          {
+            "id": "mxyx6qykbp6zxs88",
+            "parent": "mxyx6qyk40y258eq",
+            "kind": "folder",
+            "title": "0-VAA"
+          },
+          {
+            "id": "mxyx6qykayibu7ro",
+            "parent": "mxyx6qykbp6zxs88",
+            "kind": "folder",
+            "title": "1-PUD Maps"
+          },
+          {
+            "id": "mxyx6qyj3ybp78xz",
+            "parent": "",
+            "kind": "layer",
+            "title": "15cm Imagery (2024)",
+            "key": "l:19db74dfe1c-layer-209"
+          },
+          {
+            "id": "mxyx6qykl7eslb2t",
+            "parent": "mxyx6qykfv0laq8o",
+            "kind": "layer",
+            "title": "VAAChildcareCenter",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2373589a8-layer-174/l:19db7609e45-layer-211"
+          },
+          {
+            "id": "mxyx6qykrz4fkpdq",
+            "parent": "mxyx6qykbp6zxs88",
+            "kind": "folder",
+            "title": "2-Plats"
+          },
+          {
+            "id": "mxyx6qykz15fu4t4",
+            "parent": "mxyx6qyk0avnicc1",
+            "kind": "layer",
+            "title": "Prim Hsg Slp 0-30%",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:19d97142d4c-layer-137/l:19d97562dc6-layer-139"
+          },
+          {
+            "id": "mxyx6qykzzzqxd4l",
+            "parent": "mxyx6qyk0avnicc1",
+            "kind": "layer",
+            "title": "2026 EAP Align AB",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:19d97142d4c-layer-137/l:19d9701d778-layer-134"
+          },
+          {
+            "id": "mxyx6qyk562lfbpx",
+            "parent": "mxyx6qyk0avnicc1",
+            "kind": "layer",
+            "title": "2026 EAP Rd Opt1-3",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:19d97142d4c-layer-137/l:19d9713ada5-layer-135"
+          },
+          {
+            "id": "mxyx6qykyi1gzrr2",
+            "parent": "mxyx6qyk0avnicc1",
+            "kind": "layer",
+            "title": "2022 EAP Align AB",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:19d97142d4c-layer-137/l:19d9722ca3f-layer-150"
+          },
+          {
+            "id": "mxyx6qykhro9c8ag",
+            "parent": "mxyx6qyk0avnicc1",
+            "kind": "layer",
+            "title": "2022 EAP Rd Opt1-3",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:19d97142d4c-layer-137/l:19d9713f655-layer-136"
+          },
+          {
+            "id": "mxyx6qyk6eu3s3me",
+            "parent": "mxyx6qykbp6zxs88",
+            "kind": "folder",
+            "title": "3-PA-A+B+C+D"
+          },
+          {
+            "id": "mxyx6qykfv0laq8o",
+            "parent": "mxyx6qykbp6zxs88",
+            "kind": "folder",
+            "title": "4-PA-E+F"
+          },
+          {
+            "id": "mxyy80kyhdlv7ufb",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "folder",
+            "title": "1-Dev Concepts",
+            "hidden": false
+          },
+          {
+            "id": "mxyya8es06srobsp",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "folder",
+            "title": "2-Phasing Plan"
+          },
+          {
+            "id": "mxyyb66zs4p7fkpj",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "folder",
+            "title": "3-Irrigation"
+          },
+          {
+            "id": "mxyx6qykfj6j8cgq",
+            "parent": "mxyyb66zs4p7fkpj",
+            "kind": "layer",
+            "title": "1-202611 Irrigation Concept",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a232445e3a-layer-173"
+          },
+          {
+            "id": "mxyx6qykwqho5d7q",
+            "parent": "mxyybltv9kz5e4a4",
+            "kind": "layer",
+            "title": "3-2025 Bosk Apt P1 Trail",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2373589a8-layer-174/l:1a22d665ff1-layer-174"
+          },
+          {
+            "id": "mxyybltv9kz5e4a4",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "folder",
+            "title": "4-Pond+Park"
+          },
+          {
+            "id": "mxyybv4jjm1cutfv",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "folder",
+            "title": "5-Grading+Road Plans"
+          },
+          {
+            "id": "mxyx6qyk9h5gm4pc",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "PA A/B & Cres Hill",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:19db1472f0b-layer-146"
+          },
+          {
+            "id": "mxyx6qyk0avnicc1",
+            "parent": "mxyx6qykbp6zxs88",
+            "kind": "folder",
+            "title": "5-East Avon Preserve"
+          },
+          {
+            "id": "mxyx6qykqqdx8wjr",
+            "parent": "mxyx6qykrz4fkpdq",
+            "kind": "layer",
+            "title": "Ditch Maintenance Agreement Parcels (GIS)",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238a84e7d-layer-173/l:1a238a5f9f9-layer-172"
+          },
+          {
+            "id": "mxyx6qykahdjlvuo",
+            "parent": "mxyx6qykrz4fkpdq",
+            "kind": "layer",
+            "title": "2025 VAA Dev Concept",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238a84e7d-layer-173/l:1a238dd772e-layer-175"
+          },
+          {
+            "id": "mxyx6qyk3afk8w1w",
+            "parent": "mxyx6qykrz4fkpdq",
+            "kind": "layer",
+            "title": "3-2024 AFP 4th Amnd Recorded",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238a84e7d-layer-173/l:1a238e15d11-layer-176"
+          },
+          {
+            "id": "mxyx6qykodnca4j2",
+            "parent": "mxyx6qykrz4fkpdq",
+            "kind": "layer",
+            "title": "2-2025 AFP 5TH AMND Recorded",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238a84e7d-layer-173/l:1a238e2b5e3-layer-177"
+          },
+          {
+            "id": "mxyx6qyk7qlbz9mo",
+            "parent": "mxyzbhdazwwhkjxk",
+            "kind": "layer",
+            "title": "20261012 Phase 3B 7 and 8",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a1c79d5033-layer-159"
+          },
+          {
+            "id": "mxyx6qykmdvdf32v",
+            "parent": "mxyx6qykayibu7ro",
+            "kind": "layer",
+            "title": "Current PUD Boundaries (GIS)",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238b1a4b0-layer-174/l:1a23322f001-layer-172"
+          },
+          {
+            "id": "mxyx6qyk6rosv2ow",
+            "parent": "mxyx6qykayibu7ro",
+            "kind": "layer",
+            "title": "4-2007 VAA PUD Map annotated",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238b1a4b0-layer-174/l:1a23cd47907-layer-178"
+          },
+          {
+            "id": "mxyx6qykx5s7t3q7",
+            "parent": "mxyx6qykayibu7ro",
+            "kind": "layer",
+            "title": "3-2019 VAA PUD Map Amend No. 1",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238b1a4b0-layer-174/l:1a23cd6d061-layer-179"
+          },
+          {
+            "id": "mxyx6qyk525jgapt",
+            "parent": "mxyx6qykayibu7ro",
+            "kind": "layer",
+            "title": "2-2024 VAA PUD Map Amend No. 2",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238b1a4b0-layer-174/l:1a23cda8536-layer-180"
+          },
+          {
+            "id": "mxyx6qykeaubn6jf",
+            "parent": "mxyx6qykayibu7ro",
+            "kind": "layer",
+            "title": "1-2026 VAA PUD Map Amend No. 3",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a238b1a4b0-layer-174/l:1a23ceaa9f6-layer-181"
+          },
+          {
+            "id": "mxyx6qykabrp6rjz",
+            "parent": "mxyx6qyk40y258eq",
+            "kind": "folder",
+            "title": "0-Town"
+          },
+          {
+            "id": "mxyx6qykgtdklzj9",
+            "parent": "mxyx6qykabrp6rjz",
+            "kind": "folder",
+            "title": "Lot B"
+          },
+          {
+            "id": "mxyx6qyk00l36xa6",
+            "parent": "mxyx6qykgtdklzj9",
+            "kind": "layer",
+            "title": "Footprint Plans Lot B",
+            "key": "l:19c71f21749-layer-112/l:1a1d03f31e5-layer-159/l:19c71f43a29-layer-114/l:19c7bec62a3-layer-122"
+          },
+          {
+            "id": "mxyx6qykyps34txf",
+            "parent": "mxyx6qykgtdklzj9",
+            "kind": "layer",
+            "title": "Polygons Lot B",
+            "key": "l:19c71f21749-layer-112/l:1a1d03f31e5-layer-159/l:19c71f43a29-layer-114/l:19c71f18c71-layer-107"
+          },
+          {
+            "id": "mxyx6qyk9obfylu1",
+            "parent": "mxyx6qykgtdklzj9",
+            "kind": "layer",
+            "title": "Lines Lot B",
+            "key": "l:19c71f21749-layer-112/l:1a1d03f31e5-layer-159/l:19c71f43a29-layer-114/l:19c71f18c72-layer-108"
+          },
+          {
+            "id": "mxyx6qykrs8jcpmb",
+            "parent": "mxyx6qykabrp6rjz",
+            "kind": "folder",
+            "title": "Lot 3"
+          },
+          {
+            "id": "mxyx6qykkwc56jwd",
+            "parent": "mxyx6qykrs8jcpmb",
+            "kind": "layer",
+            "title": "Footprint plans Lot 3",
+            "key": "l:19c71f21749-layer-112/l:1a1d03f31e5-layer-159/l:19c71f38b1d-layer-113/l:19c7bec6e05-layer-123"
+          },
+          {
+            "id": "mxyx6qykdz9dgz9d",
+            "parent": "mxyx6qykrs8jcpmb",
+            "kind": "layer",
+            "title": "Polygons Lot 3",
+            "key": "l:19c71f21749-layer-112/l:1a1d03f31e5-layer-159/l:19c71f38b1d-layer-113/l:19c71f1ccb5-layer-110"
+          },
+          {
+            "id": "mxyx6qykosrpkthn",
+            "parent": "mxyx6qykrs8jcpmb",
+            "kind": "layer",
+            "title": "Lines Lot 3",
+            "key": "l:19c71f21749-layer-112/l:1a1d03f31e5-layer-159/l:19c71f38b1d-layer-113/l:19c71f1ccb5-layer-111"
+          },
+          {
+            "id": "mxyx6qykkg7orrml",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "05/26 TC A2 FnlDrn",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a1c72a94a6-layer-153"
+          },
+          {
+            "id": "mxz16ewxw0uyqv6k",
+            "parent": "mxyy80kyhdlv7ufb",
+            "kind": "layer",
+            "title": "1-202502 Land Use Concept",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a29ef590c6-layer-182"
+          },
+          {
+            "id": "mxyx6qyku4jadthk",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "10/25 AFP 5Amnd",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a1c78a26a2-layer-158"
+          },
+          {
+            "id": "mxyx6qyktu59ygbm",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "03/24 AFP 4Amnd",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a1c79370cd-layer-159"
+          },
+          {
+            "id": "mxyx6qyk45vb8h7j",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "2025 PA-A Mstr Pl",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a2376348e0-layer-175"
+          },
+          {
+            "id": "mxyzbhdazwwhkjxk",
+            "parent": "mxyybv4jjm1cutfv",
+            "kind": "folder",
+            "title": "1-PH 3B"
+          },
+          {
+            "id": "mxyx6qykgz5gubku",
+            "parent": "mxyy80kyhdlv7ufb",
+            "kind": "layer",
+            "title": "2-202502 Traer PA-A Concept",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a21e5ecf41-layer-173"
+          },
+          {
+            "id": "mxz5s3txtc9uahjl",
+            "parent": "mxyya8es06srobsp",
+            "kind": "layer",
+            "title": "1-20260617 Phase 1",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a29f411cd5-layer-183"
+          },
+          {
+            "id": "mxz5s3txlxqx43t1",
+            "parent": "mxyya8es06srobsp",
+            "kind": "layer",
+            "title": "2-20260617 Phase 2",
+            "key": "l:1a29f70af3e-layer-184"
+          },
+          {
+            "id": "mxz7fole61ex5pug",
+            "parent": "mxyya8es06srobsp",
+            "kind": "layer",
+            "title": "3-20260617 Phase 3",
+            "key": "l:1a29f963227-layer-185"
+          },
+          {
+            "id": "my0aqlvb81a4cecn",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "4-2026.06.17 Phase 4",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a2a388db4a-layer-186"
+          },
+          {
+            "id": "my0aqlvbce8evb62",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "2-20260617 Phase 2",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a29f70af3e-layer-184"
+          },
+          {
+            "id": "my0aqlvbl7dhppe9",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "1-202608 Phase 3B Trail",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a2a38901e6-layer-187"
+          },
+          {
+            "id": "my0aqlvb86dg0m2e",
+            "parent": "mxyx6qyk6eu3s3me",
+            "kind": "layer",
+            "title": "3-20260617 Phase 3",
+            "key": "l:19c71f21749-layer-112/l:19c729f97ad-layer-114/l:1a2372e7812-layer-173/l:1a29f963227-layer-185"
+          }
+        ],
+        "presets": [
+          {
+            "id": "stormwater",
+            "title": "Stormwater Investigation",
+            "keys": []
+          },
+          {
+            "id": "easements",
+            "title": "Easement Research",
+            "keys": []
+          },
+          {
+            "id": "development",
+            "title": "Development Review",
+            "keys": []
+          },
+          {
+            "id": "topography",
+            "title": "Topographic Analysis",
+            "keys": []
+          },
+          {
+            "id": "capital",
+            "title": "Capital Projects",
+            "keys": []
+          }
+        ],
+        "showUnassigned": true,
+        "startExpanded": false
+      },
+      "id": "widget_35",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    },
+    "widget_36": {
+      "uri": "widgets/avon-layer-catalog/",
+      "version": "1.1.0",
+      "label": "Avon Layer Catalog",
+      "config": {
+        "groupId": "340c511ef6b94a31adb6fdbd3f4ed191",
+        "groupTitle": "Engineering Map"
+      },
+      "id": "widget_36",
+      "useMapWidgetIds": [
+        "widget_1"
+      ]
+    }
+  },
+  "widgetsManifest": {},
+  "views": {
+    "view_4": {
+      "id": "view_4",
+      "label": "Layers",
+      "layout": {
+        "LARGE": "layout_18"
+      }
+    },
+    "view_5": {
+      "id": "view_5",
+      "label": "Legend",
+      "layout": {
+        "LARGE": "layout_19"
+      }
+    },
+    "view_6": {
+      "id": "view_6",
+      "label": "Catalog",
+      "layout": {
+        "LARGE": "layout_20"
+      }
+    }
+  },
+  "sections": {
+    "section_2": {
+      "id": "section_2",
+      "label": "Section 2",
+      "views": [
+        "view_4",
+        "view_6",
+        "view_5"
+      ],
+      "defaultView": "view_4"
+    }
+  },
+  "dialogs": {},
+  "dataSources": {
+    "widget_9-output": {
+      "id": "widget_9-output",
+      "type": "FEATURE_LAYER",
+      "label": "Elevation Profile statistics",
+      "originDataSources": [],
+      "isOutputFromWidget": true,
+      "isDataInDataSourceInstance": false,
+      "schema": {
+        "label": "Elevation Profile statistics",
+        "idField": "OBJECTID",
+        "fields": {
+          "name": {
+            "alias": "Name",
+            "type": "NUMBER",
+            "jimuName": "name",
+            "name": "name"
+          },
+          "OBJECTID": {
+            "alias": "OBJECTID",
+            "type": "NUMBER",
+            "jimuName": "OBJECTID",
+            "name": "OBJECTID"
+          },
+          "maxDistance": {
+            "alias": "MAXDistance",
+            "type": "STRING",
+            "jimuName": "maxDistance",
+            "name": "maxDistance"
+          },
+          "minElevation": {
+            "alias": "MINElevation",
+            "type": "STRING",
+            "jimuName": "minElevation",
+            "name": "minElevation"
+          },
+          "maxElevation": {
+            "alias": "MAXElevation",
+            "type": "STRING",
+            "jimuName": "maxElevation",
+            "name": "maxElevation"
+          },
+          "avgElevation": {
+            "alias": "AVGElevation",
+            "type": "STRING",
+            "jimuName": "avgElevation",
+            "name": "avgElevation"
+          },
+          "elevationGain": {
+            "alias": "ElevationGain",
+            "type": "STRING",
+            "jimuName": "elevationGain",
+            "name": "elevationGain"
+          },
+          "elevationLoss": {
+            "alias": "ElevationLoss",
+            "type": "STRING",
+            "jimuName": "elevationLoss",
+            "name": "elevationLoss"
+          },
+          "maxPositiveSlope": {
+            "alias": "MAXPositiveSlope",
+            "type": "STRING",
+            "jimuName": "maxPositiveSlope",
+            "name": "maxPositiveSlope"
+          },
+          "maxNegativeSlope": {
+            "alias": "MAXNegativeSlope",
+            "type": "STRING",
+            "jimuName": "maxNegativeSlope",
+            "name": "maxNegativeSlope"
+          },
+          "avgPositiveSlope": {
+            "alias": "AVGPositiveSlope",
+            "type": "STRING",
+            "jimuName": "avgPositiveSlope",
+            "name": "avgPositiveSlope"
+          },
+          "avgNegativeSlope": {
+            "alias": "AVGNegativeSlope",
+            "type": "STRING",
+            "jimuName": "avgNegativeSlope",
+            "name": "avgNegativeSlope"
+          }
+        }
+      },
+      "geometryType": "esriGeometryPolyline"
+    },
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_MAP",
+      "sourceLabel": "Engineering GIS Viewer Map Custom",
+      "itemId": "c5e8a93d7a32431987dee66d159247a7",
+      "portalUrl": "https://AVON-COLORADO.maps.arcgis.com"
+    }
+  },
+  "messageConfigs": {},
+  "attributes": {
+    "portalUrl": "https://AVON-COLORADO.maps.arcgis.com",
+    "isWebTier": false,
+    "clientId": "",
+    "express": false,
+    "title": "Engineering GIS Viewer",
+    "description": "",
+    "type": "Web Experience",
+    "thumbnail": null
+  },
+  "sharedThemeVariables": {
+    "header": {
+      "bg": "#ffffff",
+      "color": "#383a34"
+    },
+    "body": {
+      "color": "#383a34",
+      "link": "#016473"
+    },
+    "button": {
+      "bg": "#016473",
+      "color": "#ffffff"
+    }
+  },
+  "pageStructure": [
+    {
+      "page_0": []
+    }
+  ],
+  "timestamp": 1798044860718,
+  "utilities": {
+    "utility_1": {
+      "id": "utility_1",
+      "type": "PRINTING",
+      "name": "printTask",
+      "label": "Printing",
+      "url": "https://utility.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer/Export%20Web%20Map%20Task",
+      "source": "org",
+      "orgSetting": {}
+    }
+  },
+  "mainLocale": "en-us",
+  "lastEditor": "MHiggins6",
+  "savedThemes": [],
+  "customTheme": {},
+  "customThemeOptions": {},
+  "historyLabels": {
+    "views": {
+      "view_6": [
+        "View"
+      ]
+    }
+  },
+  "publishTimestamp": 1798044861265
+}

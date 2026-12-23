@@ -1,0 +1,27 @@
+{
+  "name": "avon-layer-catalog",
+  "label": "Avon Layer Catalog",
+  "type": "widget",
+  "version": "1.1.0",
+  "exbVersion": "1.21.0",
+  "author": "Town of Avon GIS",
+  "description": "Discover and add layers from an ArcGIS Online group at runtime.",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "hasSettingPage": true
+  },
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "settingDependency": [
+    "jimu-arcgis"
+  ],
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 340,
+    "height": 520
+  }
+}
